@@ -1,0 +1,22 @@
+# Secrets, keys, local databases, backups & runtime artifacts (never commit to Git)
+.env
+.venv/
+venv/
+data/
+backups/
+models/
+scratch/
+*.key
+*.fingerprint
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.joblib
+*.pkl
+*.tmp
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+edupredict_pro/frontend/dist/

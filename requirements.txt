@@ -1,0 +1,15 @@
+streamlit>=1.58.0
+pandas>=3.0.0
+numpy>=2.4.0
+scikit-learn>=1.9.0
+xgboost>=3.4.0
+lightgbm>=4.7.0
+catboost>=1.2.10
+shap>=0.54.0
+plotly>=6.7.0
+joblib>=1.5.0
+openpyxl>=3.1.5
+werkzeug>=3.1.0
+SQLAlchemy>=2.0.0
+# Uncomment for PostgreSQL deployment:
+# psycopg2-binary>=2.9.9
